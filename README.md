@@ -13,7 +13,7 @@ An exploratory data analysis (EDA) of the WHO **Life Expectancy Data** dataset (
   - **16-Year Progress:** Tracked global average life expectancy rising from `66.75` years in `2000` to `71.62` years in `2015` (`+4.87` years overall).
   - **Country Extremes:** Contrasted top-performing nations (such as Japan at `~82.5` years) with lagging regions (such as Sierra Leone at `~46.1` years) to highlight a `~36`-year gap.
 
-## Tech Stack
+## Tech Tools 
 - **Language:** Python
 - **Libraries:** `pandas`, `numpy`, `matplotlib`, `seaborn`
 - **Environment:** Jupyter Notebook
